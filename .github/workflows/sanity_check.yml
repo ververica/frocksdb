@@ -35,6 +35,9 @@ jobs:
     - name: Download clang-format-diff.py
       run: wget https://raw.githubusercontent.com/llvm/llvm-project/release/12.x/clang/tools/clang-format/clang-format-diff.py
 
+    - name: Install clang-format
+      run: pip install clang-format==17.0.6
+
     - name: Check format
       run: VERBOSE_CHECK=1 make check-format
 
